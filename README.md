@@ -6,11 +6,16 @@
 
 | 安装包 | 同版源码和许可 |
 | --- | --- |
+| [v1.8.11](https://github.com/Yaaaaang520/shiguang-releases/releases/tag/v1.8.11) | [对应源码](https://github.com/Yaaaaang520/Shiguang/tree/v1.8.11) · [源码 ZIP](https://github.com/Yaaaaang520/Shiguang/archive/refs/tags/v1.8.11.zip) · [构建方法](https://github.com/Yaaaaang520/Shiguang/blob/v1.8.11/BUILD.md) · [GPLv3 全文](https://github.com/Yaaaaang520/Shiguang/blob/v1.8.11/LICENSE) · [第三方声明](https://github.com/Yaaaaang520/Shiguang/blob/v1.8.11/THIRD_PARTY_NOTICES.md) · [组件许可](https://github.com/Yaaaaang520/Shiguang/tree/v1.8.11/LICENSES) |
 | [v1.8.10](https://github.com/Yaaaaang520/shiguang-releases/releases/tag/v1.8.10) | [对应源码](https://github.com/Yaaaaang520/Shiguang/tree/v1.8.10) · [源码 ZIP](https://github.com/Yaaaaang520/Shiguang/archive/refs/tags/v1.8.10.zip) · [构建方法](https://github.com/Yaaaaang520/Shiguang/blob/v1.8.10/BUILD.md) · [GPLv3 全文](https://github.com/Yaaaaang520/Shiguang/blob/v1.8.10/LICENSE) · [第三方声明](https://github.com/Yaaaaang520/Shiguang/blob/v1.8.10/THIRD_PARTY_NOTICES.md) · [组件许可](https://github.com/Yaaaaang520/Shiguang/tree/v1.8.10/LICENSES) |
 
 ## 核对下载
 
 Windows 安装包未使用 Authenticode 签名。Android APK 通过 v2 和 v3 签名验证。客户端使用内置公钥验证更新清单，再核对安装包及界面包的 SHA-256。可在 PowerShell 执行 `Get-FileHash -Algorithm SHA256 文件名`，与对应版本的校验值对照。
+
+## v1.8.11
+
+进入、新建和切换 AI 对话时，点击输入框后再开始输入。两端安装包现已随附项目许可、集中声明和 23 份组件文件。APK 沿用原发布证书。[安装包 SHA-256](https://github.com/Yaaaaang520/Shiguang/blob/v1.8.11/README.md) · [构建及验收记录](https://github.com/Yaaaaang520/Shiguang/blob/v1.8.11/BUILD.md)
 
 ## v1.8.10
 
