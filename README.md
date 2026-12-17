@@ -6,12 +6,24 @@
 
 | 安装包 | 同版源码和许可 |
 | --- | --- |
+| [v1.9.5](https://github.com/Yaaaaang520/shiguang-releases/releases/tag/v1.9.5) | [对应源码](https://github.com/Yaaaaang520/Shiguang/tree/v1.9.5) · [源码 ZIP](https://github.com/Yaaaaang520/Shiguang/archive/refs/tags/v1.9.5.zip) · [构建方法](https://github.com/Yaaaaang520/Shiguang/blob/v1.9.5/BUILD.md) · [GPLv3 全文](https://github.com/Yaaaaang520/Shiguang/blob/v1.9.5/LICENSE) · [第三方声明](https://github.com/Yaaaaang520/Shiguang/blob/v1.9.5/THIRD_PARTY_NOTICES.md) · [组件许可](https://github.com/Yaaaaang520/Shiguang/tree/v1.9.5/LICENSES) |
 | [v1.8.11](https://github.com/Yaaaaang520/shiguang-releases/releases/tag/v1.8.11) | [对应源码](https://github.com/Yaaaaang520/Shiguang/tree/v1.8.11) · [源码 ZIP](https://github.com/Yaaaaang520/Shiguang/archive/refs/tags/v1.8.11.zip) · [构建方法](https://github.com/Yaaaaang520/Shiguang/blob/v1.8.11/BUILD.md) · [GPLv3 全文](https://github.com/Yaaaaang520/Shiguang/blob/v1.8.11/LICENSE) · [第三方声明](https://github.com/Yaaaaang520/Shiguang/blob/v1.8.11/THIRD_PARTY_NOTICES.md) · [组件许可](https://github.com/Yaaaaang520/Shiguang/tree/v1.8.11/LICENSES) |
 | [v1.8.10](https://github.com/Yaaaaang520/shiguang-releases/releases/tag/v1.8.10) | [对应源码](https://github.com/Yaaaaang520/Shiguang/tree/v1.8.10) · [源码 ZIP](https://github.com/Yaaaaang520/Shiguang/archive/refs/tags/v1.8.10.zip) · [构建方法](https://github.com/Yaaaaang520/Shiguang/blob/v1.8.10/BUILD.md) · [GPLv3 全文](https://github.com/Yaaaaang520/Shiguang/blob/v1.8.10/LICENSE) · [第三方声明](https://github.com/Yaaaaang520/Shiguang/blob/v1.8.10/THIRD_PARTY_NOTICES.md) · [组件许可](https://github.com/Yaaaaang520/Shiguang/tree/v1.8.10/LICENSES) |
 
 ## 核对下载
 
 Windows 安装包未使用 Authenticode 签名。Android APK 通过 v2 和 v3 签名验证。客户端使用内置公钥验证更新清单，再核对安装包及界面包的 SHA-256。可在 PowerShell 执行 `Get-FileHash -Algorithm SHA256 文件名`，与对应版本的校验值对照。
+
+## v1.9.5
+
+- 在日志和待办里粘贴图片，打开预览后可复制图片。内置 Codex Remote 支持拖入文件、粘贴截图，Android 还可通过支持图片的输入法添加图片。
+- 在「设置 → 回收站」恢复过去 15 天内删除的日志和待办。选中日志文字可加粗、高亮、调整字号或创建待办。日志和待办都支持多级列表。
+- 筛选日志时可展开子标签下的记录。长按或右键点击 AI 历史对话可改名、删除。DSH Remote 和 Codex Remote 收到任务完成消息后可发出提醒。
+- 在「设置 → 账号与备份」查看按登录账号备份到本机的云端附件原件。已备份的文件可离线另存。
+
+本次包含原生组件更新。请在「设置 → 更新日志」检查更新，按提示完成应用升级。使用同一云空间的设备请一起升级，旧版可能忽略回收站和文字样式。
+
+Android 沿用 1.8.11 的发布证书。[安装包 SHA-256](https://github.com/Yaaaaang520/Shiguang/blob/v1.9.5/README.md) · [构建及验收记录](https://github.com/Yaaaaang520/Shiguang/blob/v1.9.5/BUILD.md)
 
 ## v1.8.11
 
