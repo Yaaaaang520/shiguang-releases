@@ -6,6 +6,7 @@
 
 | 安装包 | 同版源码和许可 |
 | --- | --- |
+| [v1.9.8](https://github.com/Yaaaaang520/shiguang-releases/releases/tag/v1.9.8) | [对应源码](https://github.com/Yaaaaang520/Shiguang/tree/v1.9.8) · [源码 ZIP](https://github.com/Yaaaaang520/Shiguang/archive/refs/tags/v1.9.8.zip) · [构建方法](https://github.com/Yaaaaang520/Shiguang/blob/v1.9.8/BUILD.md) · [GPLv3 全文](https://github.com/Yaaaaang520/Shiguang/blob/v1.9.8/LICENSE) · [第三方声明](https://github.com/Yaaaaang520/Shiguang/blob/v1.9.8/THIRD_PARTY_NOTICES.md) · [组件许可](https://github.com/Yaaaaang520/Shiguang/tree/v1.9.8/LICENSES) |
 | [v1.9.5](https://github.com/Yaaaaang520/shiguang-releases/releases/tag/v1.9.5) | [对应源码](https://github.com/Yaaaaang520/Shiguang/tree/v1.9.5) · [源码 ZIP](https://github.com/Yaaaaang520/Shiguang/archive/refs/tags/v1.9.5.zip) · [构建方法](https://github.com/Yaaaaang520/Shiguang/blob/v1.9.5/BUILD.md) · [GPLv3 全文](https://github.com/Yaaaaang520/Shiguang/blob/v1.9.5/LICENSE) · [第三方声明](https://github.com/Yaaaaang520/Shiguang/blob/v1.9.5/THIRD_PARTY_NOTICES.md) · [组件许可](https://github.com/Yaaaaang520/Shiguang/tree/v1.9.5/LICENSES) |
 | [v1.8.11](https://github.com/Yaaaaang520/shiguang-releases/releases/tag/v1.8.11) | [对应源码](https://github.com/Yaaaaang520/Shiguang/tree/v1.8.11) · [源码 ZIP](https://github.com/Yaaaaang520/Shiguang/archive/refs/tags/v1.8.11.zip) · [构建方法](https://github.com/Yaaaaang520/Shiguang/blob/v1.8.11/BUILD.md) · [GPLv3 全文](https://github.com/Yaaaaang520/Shiguang/blob/v1.8.11/LICENSE) · [第三方声明](https://github.com/Yaaaaang520/Shiguang/blob/v1.8.11/THIRD_PARTY_NOTICES.md) · [组件许可](https://github.com/Yaaaaang520/Shiguang/tree/v1.8.11/LICENSES) |
 | [v1.8.10](https://github.com/Yaaaaang520/shiguang-releases/releases/tag/v1.8.10) | [对应源码](https://github.com/Yaaaaang520/Shiguang/tree/v1.8.10) · [源码 ZIP](https://github.com/Yaaaaang520/Shiguang/archive/refs/tags/v1.8.10.zip) · [构建方法](https://github.com/Yaaaaang520/Shiguang/blob/v1.8.10/BUILD.md) · [GPLv3 全文](https://github.com/Yaaaaang520/Shiguang/blob/v1.8.10/LICENSE) · [第三方声明](https://github.com/Yaaaaang520/Shiguang/blob/v1.8.10/THIRD_PARTY_NOTICES.md) · [组件许可](https://github.com/Yaaaaang520/Shiguang/tree/v1.8.10/LICENSES) |
@@ -13,6 +14,17 @@
 ## 核对下载
 
 Windows 安装包未使用 Authenticode 签名。Android APK 通过 v2 和 v3 签名验证。客户端使用内置公钥验证更新清单，再核对安装包及界面包的 SHA-256。可在 PowerShell 执行 `Get-FileHash -Algorithm SHA256 文件名`，与对应版本的校验值对照。
+
+## v1.9.8
+
+- 在「待办」切换时间范围时，未完成的过往任务会一并显示。每条上方都有「已逾期」标记，置顶的待办也能看到。
+- 在待办列表、当天日程或时间轴点右侧垃圾桶，确认后移入回收站。15 天内可以从「设置 → 回收站」恢复。
+- 月历新增节气、农历和公历节日。2024–2027 年按中国大陆放假安排标注「休」和「班」。点日期可查看详情。
+- 实心圆列表标记放大 50%。标签和学习助手对话历史侧栏平滑收起，快速重新打开时保留输入草稿。
+
+已安装分享版的用户可在「设置 → 更新日志」检查更新。安卓安装包沿用 1.9.5 的发布证书。
+
+[安装包 SHA-256](https://github.com/Yaaaaang520/Shiguang/blob/v1.9.8/README.md) · [构建及验收记录](https://github.com/Yaaaaang520/Shiguang/blob/v1.9.8/BUILD.md)
 
 ## v1.9.5
 
