@@ -6,6 +6,7 @@
 
 | 安装包 | 同版源码和许可 |
 | --- | --- |
+| [v2.0.0](https://github.com/Yaaaaang520/shiguang-releases/releases/tag/v2.0.0) | [对应源码](https://github.com/Yaaaaang520/Shiguang/tree/v2.0.0) · [源码 ZIP](https://github.com/Yaaaaang520/Shiguang/archive/refs/tags/v2.0.0.zip) · [构建方法](https://github.com/Yaaaaang520/Shiguang/blob/v2.0.0/BUILD.md) · [GPLv3 全文](https://github.com/Yaaaaang520/Shiguang/blob/v2.0.0/LICENSE) · [第三方声明](https://github.com/Yaaaaang520/Shiguang/blob/v2.0.0/THIRD_PARTY_NOTICES.md) · [组件许可](https://github.com/Yaaaaang520/Shiguang/tree/v2.0.0/LICENSES) |
 | [v1.9.8](https://github.com/Yaaaaang520/shiguang-releases/releases/tag/v1.9.8) | [对应源码](https://github.com/Yaaaaang520/Shiguang/tree/v1.9.8) · [源码 ZIP](https://github.com/Yaaaaang520/Shiguang/archive/refs/tags/v1.9.8.zip) · [构建方法](https://github.com/Yaaaaang520/Shiguang/blob/v1.9.8/BUILD.md) · [GPLv3 全文](https://github.com/Yaaaaang520/Shiguang/blob/v1.9.8/LICENSE) · [第三方声明](https://github.com/Yaaaaang520/Shiguang/blob/v1.9.8/THIRD_PARTY_NOTICES.md) · [组件许可](https://github.com/Yaaaaang520/Shiguang/tree/v1.9.8/LICENSES) |
 | [v1.9.5](https://github.com/Yaaaaang520/shiguang-releases/releases/tag/v1.9.5) | [对应源码](https://github.com/Yaaaaang520/Shiguang/tree/v1.9.5) · [源码 ZIP](https://github.com/Yaaaaang520/Shiguang/archive/refs/tags/v1.9.5.zip) · [构建方法](https://github.com/Yaaaaang520/Shiguang/blob/v1.9.5/BUILD.md) · [GPLv3 全文](https://github.com/Yaaaaang520/Shiguang/blob/v1.9.5/LICENSE) · [第三方声明](https://github.com/Yaaaaang520/Shiguang/blob/v1.9.5/THIRD_PARTY_NOTICES.md) · [组件许可](https://github.com/Yaaaaang520/Shiguang/tree/v1.9.5/LICENSES) |
 | [v1.8.11](https://github.com/Yaaaaang520/shiguang-releases/releases/tag/v1.8.11) | [对应源码](https://github.com/Yaaaaang520/Shiguang/tree/v1.8.11) · [源码 ZIP](https://github.com/Yaaaaang520/Shiguang/archive/refs/tags/v1.8.11.zip) · [构建方法](https://github.com/Yaaaaang520/Shiguang/blob/v1.8.11/BUILD.md) · [GPLv3 全文](https://github.com/Yaaaaang520/Shiguang/blob/v1.8.11/LICENSE) · [第三方声明](https://github.com/Yaaaaang520/Shiguang/blob/v1.8.11/THIRD_PARTY_NOTICES.md) · [组件许可](https://github.com/Yaaaaang520/Shiguang/tree/v1.8.11/LICENSES) |
@@ -14,6 +15,32 @@
 ## 核对下载
 
 Windows 安装包未使用 Authenticode 签名。Android APK 通过 v2 和 v3 签名验证。客户端使用内置公钥验证更新清单，再核对安装包及界面包的 SHA-256。可在 PowerShell 执行 `Get-FileHash -Algorithm SHA256 文件名`，与对应版本的校验值对照。
+
+## v2.0.0
+
+- 在日志、待办或 AI 聊天添加附件时点「从墨笺选择」，可以从墨笺导出的笔记 ZIP 中勾选正文、图片和文档，也可以选择单独导出的文件。分享版在本机解析导出文件，不需要个人版账号。
+- 手机支持拍照、相册、旋转与裁剪，电脑支持拖动分屏线和新窗口预览。
+- 点左上角头像打开侧栏和设置。当天待办全部完成后，日历任务图标变灰。
+- AI 聊天支持 Markdown、自动记忆、按需检索和可关闭的 DeepSeek 联网搜索。使用自己的 API Key，服务方可能按量收费。
+- 自建云空间默认减少空闲检查。需要及时收到跨设备提醒时，可在「设置 → 账号与备份」开启空闲时仍每分钟同步。
+
+### 安装与升级
+
+请安装完整更新。原分享版用户可打开「设置 → 更新日志」检查更新。建议先备份，保留原应用进行覆盖安装。Windows x64 下载 Shiguang-Share-Windows-x64.exe，Android ARM64 下载 Shiguang-Share-Android.apk。Windows 未使用 Authenticode 签名，APK 沿用原发布证书，应用内更新使用签名清单。
+
+[同版源码](https://github.com/Yaaaaang520/Shiguang/tree/v2.0.0) · [构建步骤](https://github.com/Yaaaaang520/Shiguang/blob/v2.0.0/BUILD.md) · [GPLv3](https://github.com/Yaaaaang520/Shiguang/blob/v2.0.0/LICENSE) · [第三方许可](https://github.com/Yaaaaang520/Shiguang/blob/v2.0.0/THIRD_PARTY_NOTICES.md)
+
+### SHA-256
+
+```text
+6790b2b3c355ab197d47682cd43b77c4aab45e388abf7463784c2e7038c00891  CloudBase-Setup.txt
+2a6440796985a7078fccb07ab40e46c34198c7c033a4ea24fc1ee54055b1bcf5  sg-2a6440796985a7078fccb07ab40e46c34198c7c033a4ea24fc1ee54055b1bcf5.bin
+c2133a5544169e7926bba182b10f32c69124b602d427cf6288f0f5560a4ef878  sg-android-share.json
+bba72de6b585da6ae525d04e6df3285a794a6f7318cd7667ea81608733bca8df  sg-bba72de6b585da6ae525d04e6df3285a794a6f7318cd7667ea81608733bca8df.bin
+c5017b6962e0c36b077b1cc7a5d096730c3413c5e92547b6db3ce135ff896cc2  sg-win-share.json
+cb4803e56eee4f2695125c6b6faaaf6310665102eca5d40ec3cf7580bd3e2de4  Shiguang-Share-Android.apk
+5633b5e6ca52e859ae50f35efb60a1c6b814971b1298f5a96f546ddfe6c1cf4c  Shiguang-Share-Windows-x64.exe
+```
 
 ## v1.9.8
 
